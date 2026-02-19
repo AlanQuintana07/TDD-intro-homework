@@ -13,6 +13,12 @@
  */
 export function sumDouble(num1, num2) {
   /* TODO */
+  const sum = num1 + num2;
+  if (num1 === num2) {
+    return sum * 2;
+  } else {
+    return sum;
+  }
 }
 
 /**
@@ -29,6 +35,11 @@ export function sumDouble(num1, num2) {
  */
 export function makes10(num1, num2) {
   /* TODO */
+  if (num1 === 10 || num2 === 10 || num1 + num2 === 10) {
+    return true;
+  } else {
+    return false;
+  }
 }
 
 /**
@@ -47,6 +58,7 @@ export function makes10(num1, num2) {
  */
 export function near100(n, distance) {
   /* TODO */
+  return Math.abs(n - 100) <= distance;
 }
 
 /**
@@ -64,6 +76,7 @@ export function near100(n, distance) {
  */
 export function isMultiple35(n) {
   /* TODO */
+  return n % 3 === 0 || n % 5 === 0;
 }
 
 /**
@@ -82,6 +95,10 @@ export function isMultiple35(n) {
  */
 export function shareLastDigit(num1, num2) {
   /* TODO */
+  const lastNum1 = num1 % 10;
+  const lastNum2 = num2 % 10;
+
+  return lastNum1 === lastNum2;
 }
 
 /**
@@ -99,6 +116,11 @@ export function shareLastDigit(num1, num2) {
  */
 export function isColdAndHot(temp1, temp2) {
   /* TODO */
+  if ((temp1 < 0 && temp2 > 100) || (temp2 < 0 && temp1 > 100)) {
+    return true;
+  } else {
+    return false;
+  }
 }
 
 /**
@@ -115,6 +137,7 @@ export function isColdAndHot(temp1, temp2) {
  */
 export function makeABBA(A, B) {
   /* TODO */
+  return A + B + B + A;
 }
 
 /**
@@ -136,6 +159,11 @@ export function makeABBA(A, B) {
  */
 export function makeSLS(str1, str2) {
   /* TODO */
+  if (str1.length < str2.length) {
+    return str1 + str2 + str1;
+  } else if (str1.length > str2.length) {
+    return str2 + str1 + str2;
+  }
 }
 
 /**
@@ -157,6 +185,13 @@ export function makeSLS(str1, str2) {
  */
 export function canEnterClub(you, date) {
   /* TODO */
+  if (you <= 2 || date <= 2) {
+    return 0;
+  } else if (you >= 8 || date >= 8) {
+    return 2;
+  } else {
+    return 1;
+  }
 }
 
 /**
@@ -178,4 +213,13 @@ export function canEnterClub(you, date) {
  */
 export function shouldAnswerPhone(isMorning, isBoss, isAsleep) {
   /* TODO */
+  if (isAsleep) {
+    return false;
+  } else if (isMorning) {
+    if (isBoss) {
+      return true;
+    }
+    return false;
+  }
+  return true;
 }
